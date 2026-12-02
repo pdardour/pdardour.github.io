@@ -193,7 +193,12 @@
     var want = (box.getAttribute("data-files") || "").split(",").filter(Boolean);
     var list = want.length ? want.map(function (f) { return all.filter(function (p) { return p.f === f; })[0]; }).filter(Boolean) : all;
     box.innerHTML = list.map(function (p, i) {
-      return '<button class="pitem" type="button" data-i="' + i + '"><img loading="lazy" src="assets/img/thumb/' + esc(p.f) + '" alt="' + esc(p.cap || "Fil") + '" width="' + Math.min(640, p.w) + '" height="' + Math.round(Math.min(640, p.w) * p.h / p.w) + '">' + (p.cap ? "<span>" + esc(p.cap) + "</span>" : "") + "</button>";
+      var item = '<button class="pitem" type="button" data-i="' + i + '"><img loading="lazy" src="assets/img/thumb/' + esc(p.f) + '" alt="' + esc(p.cap || "Fil") + '" width="' + Math.min(640, p.w) + '" height="' + Math.round(Math.min(640, p.w) * p.h / p.w) + '">' + (p.cap ? "<span>" + esc(p.cap) + "</span>" : "") + "</button>";
+      if (!p.dl) return item;
+      // Download links (posters page): the poster file and a print version.
+      return '<div class="pwrap">' + item + '<p class="pdl">' + p.dl.map(function (d) {
+        return '<a href="' + esc(d.h) + '" download><span data-l="en">' + esc(d.en) + '</span><span data-l="fr">' + esc(d.fr) + '</span></a>';
+      }).join("") + "</p></div>";
     }).join("");
     box.addEventListener("click", function (e) { var b = e.target.closest(".pitem"); if (b && viewer) openPhoto(list, +b.getAttribute("data-i")); });
   });

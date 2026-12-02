@@ -50,7 +50,7 @@ html[data-lang="fr"] [data-l="en"]{display:none!important}
 .lang b{color:var(--text);font-weight:600}
 .menu-btn{display:none;background:none;border:0;padding:.4rem;cursor:pointer}
 .menu-btn span{display:block;width:24px;height:2px;background:var(--text);margin:5px 0}
-@media (max-width:860px){
+@media (max-width:980px){
   .menu-btn{display:block}
   .nav{position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--bg-deep);border-bottom:1px solid var(--line);padding:.5rem var(--gut) 1rem;display:none}
   .nav.open{display:flex}
@@ -292,3 +292,16 @@ dialog::backdrop{background:rgba(14,15,17,.9)}
 @media (max-width:1000px){.em-why-wrap{grid-template-columns:1fr}.em-why-photo{max-width:26rem}}
 @media (max-width:860px){.em-hero .wrap,.em-try{grid-template-columns:1fr}.em-hero-photo{max-width:30rem}.em-guitars{grid-template-columns:1fr;max-width:30rem}}
 @media (max-width:560px){.em-why{grid-template-columns:1fr}}
+
+/* ---------- Posters page ---------- */
+.pg-next,.pg-past{display:grid;columns:auto;gap:1rem 1.25rem;align-items:start;margin-top:1.5rem}
+.pg-next{grid-template-columns:repeat(3,1fr)}
+.pg-past{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.pg-next .pitem,.pg-past .pitem{margin:0}
+@media (max-width:700px){.pg-next{grid-template-columns:1fr}.pg-past{grid-template-columns:1fr 1fr;gap:.9rem .75rem}}
+.pg-next .pitem span{font-size:.95rem;color:var(--text)}
+.posters-more{margin:.5rem 0 0}
+.posters-more a{font-weight:600;text-decoration-color:var(--spot);text-decoration-thickness:2px;text-underline-offset:4px}
+.pdl{display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin:.4rem 0 0}
+.pdl a{font-size:.9rem;font-weight:600;color:var(--spot);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.pdl a::before{content:"↓ ";text-decoration:none}

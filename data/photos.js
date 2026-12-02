@@ -50,7 +50,6 @@ window.FILROCK_PHOTOS = {
    "cap": "Live at Mickey's Downtown — Lauderdale-by-the-Sea, FL",
    "credit": ""
   },
-  
   {
    "f": "fil-chloe-eric-1-f817dd.jpg",
    "w": 1600,
@@ -711,59 +710,172 @@ window.FILROCK_PHOTOS = {
  ],
  "posters": [
   {
+   "f": "chez-marie-dec17-2026-poster-342b91.jpg",
+   "w": 1131,
+   "h": 1600,
+   "cap": "Thu Dec 17, 2026 — Christmas Spectacular, Chez Marie French Bistro, Boca Raton",
+   "credit": "",
+   "dl": [
+    {
+     "h": "assets/print/fil-chez-marie-dec17-2026-poster.jpg",
+     "en": "Download the poster",
+     "fr": "Télécharger l'affiche"
+    },
+    {
+     "h": "assets/print/fil-chez-marie-dec17-2026-print-8.5x11.pdf",
+     "en": "Print version 8.5 × 11 (PDF)",
+     "fr": "Version à imprimer 8,5 × 11 (PDF)"
+    }
+   ]
+  },
+  {
+   "f": "kellys-jan24-2027-poster-017bda.jpg",
+   "w": 1080,
+   "h": 1350,
+   "cap": "Sun Jan 24, 2027 — Live at Kelly's Pub, Fort Lauderdale",
+   "credit": "",
+   "dl": [
+    {
+     "h": "assets/print/fil-kellys-jan24-2027-poster.jpg",
+     "en": "Download the poster",
+     "fr": "Télécharger l'affiche"
+    },
+    {
+     "h": "assets/print/fil-kellys-jan24-2027-print-8.5x11.pdf",
+     "en": "Print version 8.5 × 11 (PDF)",
+     "fr": "Version à imprimer 8,5 × 11 (PDF)"
+    }
+   ]
+  },
+  {
+   "f": "richelieu-feb11-2027-poster-a25df8.jpg",
+   "w": 1080,
+   "h": 1350,
+   "cap": "Thu Feb 11, 2027 — Club Richelieu, Pembroke Park Preserve",
+   "credit": "",
+   "dl": [
+    {
+     "h": "assets/print/fil-richelieu-feb11-2027-poster.jpg",
+     "en": "Download the poster",
+     "fr": "Télécharger l'affiche"
+    },
+    {
+     "h": "assets/print/fil-richelieu-feb11-2027-print-8.5x11.pdf",
+     "en": "Print version 8.5 × 11 (PDF)",
+     "fr": "Version à imprimer 8,5 × 11 (PDF)"
+    }
+   ]
+  },
+  {
    "f": "kellys-nov22-jan24-poster-v2-18c8df.jpg",
    "w": 1080,
    "h": 1350,
-   "cap": "Live at Kelly's Pub — Nov 22, 2026 & Jan 24, 2027",
+   "cap": "Sun Nov 22, 2026 — Live at Kelly's Pub, Fort Lauderdale",
    "credit": ""
   },
   {
    "f": "kellys-mar22-2026-poster-f15205.jpg",
    "w": 1131,
    "h": 1600,
-   "cap": "Live at Kelly's Pub — March 22, 2026",
+   "cap": "Sun Mar 22, 2026 — Kelly's Pub, Fort Lauderdale",
+   "credit": ""
+  },
+  {
+   "f": "kellys-feb28-2026-johnny-hallyday-poster-491b37.jpg",
+   "w": 1131,
+   "h": 1600,
+   "cap": "Sat Feb 28, 2026 — Kelly's Pub, Johnny Hallyday special",
+   "credit": ""
+  },
+  {
+   "f": "kellys-feb28-2026-poster-4bbd88.jpg",
+   "w": 1131,
+   "h": 1600,
+   "cap": "Sat Feb 28, 2026 — Kelly's Pub, Fort Lauderdale",
    "credit": ""
   },
   {
    "f": "chez-marie-aug21-2025-poster-27fae3.jpg",
    "w": 1049,
    "h": 1600,
-   "cap": "Chez Marie French Bistro — August 21, 2025",
+   "cap": "Thu Aug 21, 2025 — Chez Marie French Bistro, Boca Raton",
+   "credit": ""
+  },
+  {
+   "f": "chez-marie-mar20-2025-poster-664d6d.jpg",
+   "w": 1131,
+   "h": 1600,
+   "cap": "Thu Mar 20, 2025 — Chez Marie French Bistro, Boca Raton",
    "credit": ""
   },
   {
    "f": "kellys-feb18-2025-poster-5dfbd6.jpg",
    "w": 1131,
    "h": 1600,
-   "cap": "Live at Kelly's Pub — February 18, 2025",
+   "cap": "Tue Feb 18, 2025 — Kelly's Pub, Fort Lauderdale",
    "credit": ""
   },
   {
-   "f": "umbertos-christmas-2022-poster-209e76.jpg",
+   "f": "kellys-feb18-2025-poster-fr-69bd81.jpg",
    "w": 1131,
    "h": 1600,
-   "cap": "Christmas-Hanukkah Spectacular — Umberto's, Pompano Beach",
+   "cap": "Tue Feb 18, 2025 — Kelly's Pub (French poster)",
+   "credit": ""
+  },
+  {
+   "f": "boca-luna-dec19-2024-johnny-hallyday-poster-8606c4.jpg",
+   "w": 1131,
+   "h": 1600,
+   "cap": "Thu Dec 19, 2024 — Boca Luna, Johnny Hallyday night",
+   "credit": ""
+  },
+  {
+   "f": "boca-luna-nov20-2024-poster-4857ab.jpg",
+   "w": 1131,
+   "h": 1600,
+   "cap": "Wed Nov 20, 2024 — Boca Luna Luxe Lounge, Boca Raton",
+   "credit": ""
+  },
+  {
+   "f": "tiki-hut-christmas-dec1-2023-poster-e94d5d.jpg",
+   "w": 1131,
+   "h": 1600,
+   "cap": "Fri Dec 1, 2023 — Tiki Hut Christmas party, Pompano Beach",
+   "credit": ""
+  },
+  {
+   "f": "tiki-hut-may6-2023-poster-e9ebf0.jpg",
+   "w": 1131,
+   "h": 1600,
+   "cap": "Sat May 6, 2023 — Tiki Hut party, Pompano Beach",
    "credit": ""
   },
   {
    "f": "filrock-nyeve-poster-3-c93386.jpg",
    "w": 1131,
    "h": 1600,
-   "cap": "New Year's Eve post party — Umberto's, Pompano Beach",
+   "cap": "Sat Jan 21, 2023 — New Year's Eve post party, Umberto's, Pompano Beach",
+   "credit": ""
+  },
+  {
+   "f": "umbertos-christmas-2022-poster-209e76.jpg",
+   "w": 1131,
+   "h": 1600,
+   "cap": "Sat Dec 17, 2022 — Christmas-Hanukkah Spectacular, Umberto's, Pompano Beach",
    "credit": ""
   },
   {
    "f": "filrock-poster-1-932f8d.jpg",
    "w": 1000,
    "h": 1415,
-   "cap": "Live at Umberto's — Pompano Beach",
+   "cap": "Sat Sep 24, 2022 — Live at Umberto's, Pompano Beach",
    "credit": ""
   },
   {
    "f": "filrock-adv2-8b1a8d.jpg",
    "w": 1236,
    "h": 1600,
-   "cap": "Fil live at Umberto's — March 12, 2022",
+   "cap": "Sat Mar 12, 2022 — Live at Umberto's, Pompano Beach",
    "credit": ""
   },
   {
