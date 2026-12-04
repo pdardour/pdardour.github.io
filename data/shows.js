@@ -32,7 +32,7 @@ window.FILROCK_SHOWS = [
     link: "https://www.facebook.com/events/2729346464247498/"
   },
   {
-    date: "2027-02-11",
+    date: "2027-02-10",
     title: { en: "Country & line dancing with Club Richelieu Floride du Sud", fr: "Country et line dance avec le Club Richelieu Floride du Sud" },
     time: { en: "12–1 PM", fr: "12 h – 13 h" },
     venue: "Pembroke Park Preserve",

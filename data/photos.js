@@ -748,19 +748,19 @@ window.FILROCK_PHOTOS = {
    ]
   },
   {
-   "f": "richelieu-feb11-2027-poster-a25df8.jpg",
+   "f": "richelieu-feb10-2027-poster-5e04a0.jpg",
    "w": 1080,
    "h": 1350,
-   "cap": "Thu Feb 11, 2027 — Club Richelieu, Pembroke Park Preserve",
+   "cap": "Wed Feb 10, 2027 — Club Richelieu, Pembroke Park Preserve",
    "credit": "",
    "dl": [
     {
-     "h": "assets/print/fil-richelieu-feb11-2027-poster.jpg",
+     "h": "assets/print/fil-richelieu-feb10-2027-poster.jpg",
      "en": "Download the poster",
      "fr": "Télécharger l'affiche"
     },
     {
-     "h": "assets/print/fil-richelieu-feb11-2027-print-8.5x11.pdf",
+     "h": "assets/print/fil-richelieu-feb10-2027-print-8.5x11.pdf",
      "en": "Print version 8.5 × 11 (PDF)",
      "fr": "Version à imprimer 8,5 × 11 (PDF)"
     }
